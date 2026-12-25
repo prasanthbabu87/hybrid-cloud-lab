@@ -16,3 +16,8 @@
 - Done: set up the hub.
 - Checks: 4 tests passed, lint clean. There is no demo command in this repository.
 - Next: first Friday journal entry.
+
+### 2026-12-25
+- Done: first Friday journal entry.
+- Checks: 4 tests passed, lint clean. There is no demo command in this repository.
+- Next: Friday journal entry on 2027-01-01.
